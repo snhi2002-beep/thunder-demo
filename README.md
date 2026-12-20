@@ -36,7 +36,9 @@ Start ThunderID locally using its getting-started instructions. The local consol
 1. Open the ThunderID Console and create an **Express** application.
 2. Choose the sign-in methods you want (for example, email/password).
 3. Keep the redirect-based sign-in approach.
-4. Add this authorized redirect URI: `http://localhost:3000/login`.
+4. Add these authorized redirect URIs:
+   - `http://localhost:3000/login` (the Express SDK sign-in callback)
+   - `http://localhost:5173/` (the app's post-sign-in and post-sign-out destination)
 5. Copy the application's **Client ID** and **Client Secret**.
 
 The client secret is used only by the Express API. Do not put it in a `VITE_*` variable or commit it.
