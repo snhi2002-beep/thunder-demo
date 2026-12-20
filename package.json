@@ -1,0 +1,14 @@
+{
+  "name": "thunder-blog-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "pnpm@12.4.2",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @thunder-blog/api --filter @thunder-blog/web dev",
+    "dev:api": "pnpm --filter @thunder-blog/api dev",
+    "dev:web": "pnpm --filter @thunder-blog/web dev"
+  }
+}
